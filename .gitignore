@@ -1,0 +1,28 @@
+# Secrets and environment files - never commit these
+.env
+*.env
+!.env.example
+passwords*
+secrets*
+*.pem
+*.key
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,3 +1,5 @@
+> **Superseded:** This repository has been split into [movie-tracker](https://github.com/HairyHeiferDev/movie-tracker) and [fitness-database](https://github.com/HairyHeiferDev/fitness-database) (private). It is kept for history; new work happens in those repositories.
+
 # Projects
 
 Personal projects by Josh Harvey, Software Engineering Technology student at Conestoga College. These are learning projects, built to practise full-stack development and working with databases. Both main projects are works in progress.
